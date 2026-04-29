@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caluladora</title>
+    <script src="script.js"></script>
+</head>
+<body>
+       <h1>Calculadora de Aprovação</h1>
+   <label>Digite a nota do aluno:</label>
+   <input type="text" id="nota"/>
+   <button onclick="verifica()">Verificar Aprovação</button>
+   <p id="resultado"></p>
+
+
+   <section class="sobre">
+    <div>
+        <h2>Fábrica de Casinhas</h2>
+            <p>
+                A Fábrica de Casinhas é uma empresa especializada na produção de casinhas 
+                para crianças. Fundada em 2010, a empresa tem se destacado no mercado por 
+                oferecer produtos de alta qualidade, durabilidade e design inovador.
+            </p>
+    
+        <div class="sobre_descricao">
+         <h2>Missão</h2>
+            <p>
+                A missão da Fábrica de Casinhas é proporcionar momentos de alegria e diversão para as crianças, 
+                oferecendo casinhas de alta qualidade que estimulem a imaginação e a criatividade.
+    </div>
+   </section>
+   <section class="desconto">
+    <h2>Simule um desconto</h2> 
+    <label>Preencha os campos:</label>
+    <input type="text" id="valorProduto" placeholder="valor original"/>
+    <input type="text" id="valorPorcentagem" placeholder="% de desconto">
+    <button onclick="calcularDesconto()"> Calcular Desconto</button>
+    <p id="valorfinal"></p>
+   </section>
+
+
+
+</body>
+</html>
