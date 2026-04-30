@@ -11,13 +11,17 @@
 <body>
     <section class="trocarCordivs">
     <h1>Trocando de cor as divs</h1>
+
     
         <button  id="botaoTrocaCor" onclick="trocaCor()">Trocar de cor </button>
         <button  id="retornarCor" onclick="retornaCor()">Retornar a cor </button>
+        <br>
+        <br>
         <div class="trocarCorDivs" id="div1">Div 1 </div>
         <div class="trocarCorDivs" id="div2">Div 2</div>
         <div class="trocarCorDivs" id="div3">Div 3 </div>
 </section>
+<br>
 <Section class="caladoraSimples">
     <h1>Calculadora Simples</h1>
     <p>Operadores Válidos: + , - , * , / </p>
@@ -28,7 +32,24 @@
     <p id="resultado"></p>
 
 
+    <section id="trocarIdiomas">
+        <h1>Conheça novos idiomas</h1>
+        <p>Olá, eu sou a thais sua assistente do Conheça Novos Idiomas, 
+            tudo bem? Essa plataforma apresentará as principais formas de estudo para você estudar um novo idioma.
+            Deseja traduzir essa introdução para outro idioma?  </p>
+            <p>Então aproveite a plataforma e escolha qual língua você preferir!</p>
+        <select id="SeletorIdiomas">
+            <option disabled selected hidden>Selecione um idioma</option>
+            <option value="ingles">Inglês</option>
+            <option value="portugues">Português</option>
+            <option value="italiano">Italiano</option>
+            <option value="alemao">Alemão</option>
+        </select>
+        <button class="botaoSeleidioma" onclick="trocarIdiomas()">Traduzir</button>
+        <p id="palavraTraduzida" style="color: rgb(16, 54, 80);"></p>
+    </section>
+
+
 </Section>
 </body>
-
 </html>
